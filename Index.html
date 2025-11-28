@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Leap Year Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='Style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Leap Year Checker</h2>
+
+        <form method="POST">
+            <label>Enter a Year:</label>
+            <input type="number" name="year" required>
+
+            <button type="submit">Check</button>
+        </form>
+
+        {% if result %}
+        <div class="result">
+            <p>{{ result }}</p>
+        </div>
+        {% endif %}
+
+        <a class="link" href="/Check Leap Year ACP/Templates/Personal User.html">Go to Personal User Page</a>
+    </div>
+
+</body>
+
+</html>
